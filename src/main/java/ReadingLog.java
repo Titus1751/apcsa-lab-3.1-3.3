@@ -210,6 +210,10 @@ public class ReadingLog
         {
             b++;
         }
+        if (percentDone() == 100)
+        {
+            return 0;
+        }
         return b;
     }
 
@@ -239,7 +243,7 @@ public class ReadingLog
     public String getReport()
     {
         // TODO Part 6: build the report, calling percentDone() and goalMet()
-        String text = getName() + ": " + getPagesRead() + " of " + getGoal() + " (" + percentDone() + "%) ";
+        String text = getName() + ": " + getPagesRead() + " of " + getGoal() + " pages (" + percentDone() + "%) ";
         if (goalMet())
         {
             text += "GOAL MET";
