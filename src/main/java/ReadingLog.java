@@ -178,7 +178,12 @@ public class ReadingLog
     // ---------------------------------------------------------------
     public int percentDone()
     {
-            return pagesRead * 100 / goal;
+            int a = pagesRead * 100 / goal;
+            if (a >= 100)
+            {
+                return 100;
+            }
+            return a;
     }
 
     // ---------------------------------------------------------------
